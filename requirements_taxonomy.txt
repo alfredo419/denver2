@@ -1,0 +1,8 @@
+# GovEx Permit Taxonomy Normalizer -- Python dependencies
+# Install with: pip install -r requirements_taxonomy.txt
+# Tested with Python 3.9+
+
+pandas>=2.0.0         # Data manipulation and Excel I/O
+openpyxl>=3.1.0       # Excel file reading and merged cell handling
+python-docx>=1.1.0    # Word document reading and generation
+requests>=2.31.0      # HTTP requests to the LLM API (Anthropic or OpenAI)
